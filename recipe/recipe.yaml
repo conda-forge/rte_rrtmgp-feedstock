@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: rte_rrtmgp
-  version: "1.10.1"
+  version: "1.10.2"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://github.com/earth-system-radiation/rte-rrtmgp/archive/refs/tags/v${{ version }}.zip
-  sha256: d14c71588f924ae88c91a24dab22c5681ad996378a8e461a98d7e7330dae3e29
+  sha256: 229231e74f3c3bc01d034a377891671f072cba71fc89fa0b390e62a5fa07d0ec
 
 # In fact Windows builds  using [compiler('m2w64_fortran'), compiler('m2w64_c'), stdlib('m2w64_c')]
 #   but package_contents aren't found and I can't figure out how to skip tests for 
